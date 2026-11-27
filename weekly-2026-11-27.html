@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Engenius · อัปเดตงานสัปดาห์ 23–27 พ.ย. 2569</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;600;700&family=Trirong:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#121212;--ink2:#4A4A4A;--ink3:#7A7A7A;--paper:#FFFFFF;--soft:#F3F3F1;--rule:#DCDCDC;
+  --red:#D0021B;--redL:#FBE3E6;
+  --display:'Trirong','Noto Sans Thai',serif;--body:'Noto Sans Thai',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:#1C1C1C;color:var(--ink);font-family:var(--body);overflow:hidden}
+::selection{background:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+.stage{position:fixed;inset:0 0 56px 0;display:flex;align-items:center;justify-content:center}
+.slide{position:absolute;width:1920px;height:1080px;transform-origin:center center;display:none;overflow:hidden;background:var(--paper);
+  padding:124px 120px 76px;-webkit-user-select:text;user-select:text;cursor:text}
+.slide.on{display:flex;flex-direction:column}
+
+.slide::before{content:"Engenius AI";position:absolute;left:120px;right:120px;top:46px;padding-bottom:16px;border-bottom:1px solid var(--rule);
+  font:500 21px var(--body);letter-spacing:.02em;color:var(--ink3)}
+
+.g-cobalt{background:var(--ink);color:#fff}.g-cobalt::before{color:#9A9A9A;border-color:#3A3A3A}
+.g-pink,.g-mint,.g-yellow,.g-white{background:var(--paper)}
+.shp{display:none}
+
+h1,h2,h3,.num{font-family:var(--display)}
+h1{font-size:118px;font-weight:700;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:62px;font-weight:700;line-height:1.2;max-width:1480px;text-wrap:balance}
+h3{font-family:var(--body);font-size:30px;font-weight:700;line-height:1.3}
+.sub{font-size:30px;line-height:1.55;color:var(--ink2);max-width:1300px;margin-top:18px}
+.g-cobalt .sub,.g-cobalt .note{color:#BDBDBD}
+p,li,td,th,dd,dt,span{font-variant-numeric:tabular-nums}
+.head{margin-bottom:40px;position:relative}
+.head::after{content:"";display:block;width:120px;height:6px;background:var(--red);margin-top:26px}
+
+
+.obj{position:relative;color:inherit}
+.fill{flex:1;min-height:0;display:flex;flex-direction:column}
+.cols{display:grid;gap:90px;flex:1;min-height:0}.c2{grid-template-columns:1fr 1fr}.c21{grid-template-columns:1.35fr 1fr}
+.c2>.obj+.obj,.c21>.obj+.obj{border-left:1px solid var(--rule);padding-left:60px;margin-left:-30px}
+.g-cobalt .c2>.obj+.obj{border-color:#3A3A3A}
+
+.stk{display:inline-flex;align-items:center;gap:12px;font:700 25px/1 var(--body);white-space:nowrap}
+.stk::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--ink3)}
+.stk.hi{color:var(--red)}.stk.hi::before{background:var(--red)}.stk.mid{color:#A55F00}.stk.mid::before{background:#E08A00}.stk.lo::before,.stk.ok::before{background:#9A9A9A}
+.note{font-size:24px;line-height:1.55;margin-top:auto;padding-top:20px;color:var(--ink2)}
+
+table{width:100%;border-collapse:collapse}
+th{font:700 21px/1.3 var(--body);letter-spacing:.03em;text-align:left;padding:12px 14px;border-bottom:2px solid var(--ink);color:var(--ink2)}
+.g-cobalt th{color:#BDBDBD;border-color:#fff}
+td{font-size:30px;line-height:1.45;padding:20px 14px;border-bottom:1px solid var(--rule);vertical-align:middle}
+.g-cobalt td{border-color:#3A3A3A}
+tr:last-child td{border-bottom:none}
+.r{text-align:right;white-space:nowrap}
+td.n{font:700 56px/1 var(--display);color:var(--red)}
+td .small{display:block;font:500 21px var(--body);color:var(--ink3);margin-top:6px}
+tr.mark td{background:var(--redL)}
+.was{color:var(--ink3);font:700 46px/1 var(--display);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:4px}
+.now{color:var(--red);font:700 52px/1 var(--display)}
+.g-cobalt .was{color:#9A9A9A}.g-cobalt .now{color:#FF4D5E}
+td.thw{color:var(--ink3);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px}td.thn{font-weight:700}td.en{font-family:var(--display);font-style:italic}
+
+
+.cover{padding:0;flex-direction:row!important}
+.cover::before{left:110px;right:110px}
+.cover .c-l{flex:1.45;padding:150px 110px 90px;display:flex;flex-direction:column;justify-content:space-between}
+.cover .c-r{flex:1;display:flex;flex-direction:column;justify-content:center;padding:150px 110px 90px 0}
+.cover .c-r>div{border-top:2px solid var(--ink);padding:26px 0 32px;display:flex;flex-direction:column;background:none!important;color:var(--ink)!important}
+.cover .c-r .num{font-size:116px;font-weight:700;line-height:1;color:var(--ink)}
+.cover .c-r>div:first-child .num{color:var(--red)}
+.cover .c-r span:not(.num){font-size:28px;line-height:1.45;margin-top:10px;color:var(--ink2);max-width:560px}
+.logo{align-self:flex-start}.logo img{height:70px;display:block}
+.cover .meta{font:500 30px/1.5 var(--body);color:var(--ink2);border-top:6px solid var(--red);padding-top:24px;max-width:900px;margin-top:40px!important}
+.pg{position:absolute;right:120px;top:46px;font:600 21px var(--body);color:var(--ink3)}
+.g-cobalt .pg{color:#9A9A9A}
+
+
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;flex:1}
+.disc{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:0 60px 10px 0;background:none!important;border-top:2px solid var(--ink)}
+.disc+.disc{padding-left:60px;border-left:1px solid var(--rule)}
+.disc .num.mid{font-size:132px!important}
+.disc .num{font-size:220px!important;font-weight:700;line-height:1;margin-top:20px}
+.disc.f-mint .num{color:var(--red)}
+.disc b{font:700 36px var(--body);margin-top:6px}.disc span{font-size:28px;color:var(--ink2)}
+
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;flex:1}
+.step{border-top:2px solid var(--ink);padding:26px 30px 10px 0;display:flex;flex-direction:column;gap:16px;background:none}
+.step+.step{padding-left:30px;border-left:1px solid var(--rule)}
+.step .num{font-size:96px;font-weight:700;line-height:.9;color:var(--red)!important}
+.step h3{font-size:36px}.step p{font-size:28px;line-height:1.5;color:var(--ink2)}
+.step .gate{margin-top:auto;font:700 25px/1.45 var(--body);border-top:1px solid var(--rule);padding-top:16px}
+.ask{margin-top:36px;font:700 34px/1.4 var(--display);color:var(--red);border-top:4px solid var(--red);padding-top:22px;max-width:1500px}
+
+.hb{display:grid;grid-template-columns:1fr 520px 90px;gap:24px;align-items:center;padding:16px 0;border-bottom:1px solid var(--rule)}
+.hb:last-child{border-bottom:none}
+.hb label{font-size:29px;font-weight:600}.hb .tr{height:22px;background:var(--soft)}.hb i{display:block;height:100%;background:var(--ink)!important}
+.hb:first-child i{background:var(--red)!important}
+.hb b{font:700 44px var(--display);text-align:right}
+
+.stack{display:flex;height:72px;margin:22px 0 14px}
+.stack>div{display:flex;align-items:center;padding:0 18px;font:700 26px var(--body);white-space:nowrap}
+.stack .f-cobalt{background:var(--ink)!important;color:#fff}.stack .f-pink{background:var(--red)!important}.stack .f-white{background:var(--soft)!important}
+.legend{display:flex;flex-wrap:wrap;gap:12px 30px;font-size:24px;color:var(--ink2)}.legend i{display:inline-block;width:22px;height:22px;vertical-align:-4px;margin-right:8px}
+.legend .f-cobalt{background:var(--ink)}.legend .f-pink{background:var(--red)}.legend .f-white{background:var(--soft);outline:1px solid var(--rule)}
+
+.rchart .ax{font:500 22px var(--body);fill:#7A7A7A}.rchart .val{font:700 40px var(--display);fill:#121212}
+.rchart .rn{font:700 26px var(--body);fill:#121212}.rchart .sub2{font:500 21px var(--body);fill:#7A7A7A}.rchart .wait{font:600 19px var(--body);fill:#7A7A7A}
+
+.sum{display:grid;grid-template-columns:260px 1fr;border-top:2px solid var(--ink)}
+.sum dt{font:700 36px var(--display);padding:24px 0;border-bottom:1px solid var(--rule);color:var(--red)}.sum dd{font-size:29px;line-height:1.55;padding:24px 0;border-bottom:1px solid var(--rule)}
+.sum dt:last-of-type,.sum dd:last-of-type{border-bottom:none}
+
+.nav{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;justify-content:center;gap:10px;background:#1C1C1C;z-index:5}
+.nav button,.nav a{font:600 16px var(--body);color:#fff;background:transparent;border:1px solid rgba(255,255,255,.45);border-radius:4px;padding:6px 18px;cursor:pointer;text-decoration:none}
+.nav button:hover,.nav a:hover{background:rgba(255,255,255,.12)}.nav a.main{background:var(--red);border-color:var(--red)}
+.nav .pgn{color:#CFCFCF;font:600 16px var(--body);padding:0 6px}
+body.scroll{overflow:auto}body.scroll .stage{position:static;display:block;padding:12px 0 76px}
+body.scroll .slide{display:flex;flex-direction:column;position:relative;transform-origin:top left}body.scroll .slide.cover{flex-direction:row}
+body.scroll .wrap{overflow:hidden;margin:0 auto 14px}
+@media print{@page{size:1920px 1080px;margin:0}html,body{background:#fff;overflow:visible;height:auto}.nav{display:none}.stage{position:static;display:block}
+  .slide{display:flex!important;position:relative;transform:none!important;break-after:page;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.obj.fill>table{height:100%}
+.obj.fill .sum{height:100%;align-content:space-between}
+
+.cover h1{font-size:100px}.cover .c-r .num{white-space:nowrap;font-size:104px}
+.cover .answer{font:500 32px/1.5 var(--body);color:var(--ink);max-width:900px;margin-top:34px}
+.cover .answer b{display:block;font:700 46px/1.25 var(--display);color:var(--red);margin-bottom:6px}
+.step .who{font:600 22px/1.3 var(--body);color:var(--ink3);margin-top:-8px}
+table.tight td{padding:12px 10px;font-size:27px}
+b.hot{color:var(--red);font-family:var(--display);font-size:36px}
+.bars7 .hb{padding:11px 0}
+.obj.fill>table.trend{height:auto}table.trend td{padding-top:8px;padding-bottom:8px;font-size:26px;line-height:1.35}table.trend b.num{font-size:36px}table.trend td .small{display:inline;margin:0 0 0 10px}table.trend td:last-child .small{display:inline;margin:0 0 0 14px}table.trend td{padding-top:14px;padding-bottom:14px}body.reflow .steps[style]{grid-template-columns:1fr!important}body.reflow table.trend b.num{font-size:22px}body.reflow table.trend td{font-size:15px;padding:8px 6px}body.reflow table.trend td .small,body.reflow table.trend td:last-child .small{display:block;margin:2px 0 0}.sum.sys{grid-template-columns:300px 1fr}.sum.sys dt{font-size:32px}.sum.sys dd{font-size:27px;padding:18px 0}.sum.sys dt{padding:18px 0}span.en{font-family:var(--display);font-style:italic;font-size:1.05em}span.why{font-size:22px;color:var(--ink3)}table.ex td{padding-top:10px;padding-bottom:10px;line-height:1.4}.slide::before{content:"Engenius English  ·  อัปเดตงานสัปดาห์ 23–27 พ.ย. 2569"}table.rules td{font-size:25px;padding:9px 10px;line-height:1.35}table.rules .stk{font-size:23px}table.week td{font-size:28px;padding:22px 12px;line-height:1.5}.shotcols{grid-template-columns:1fr 760px;gap:70px;align-items:start}ul.news{list-style:none;border-top:2px solid var(--ink)}ul.news li{font-size:28px;line-height:1.55;padding:20px 0;border-bottom:1px solid var(--rule);color:var(--ink2)}ul.news li:last-child{border-bottom:none}ul.news li b{display:block;color:var(--ink);font-size:30px;margin-bottom:4px}.shot{margin:0;border-top:2px solid var(--ink);padding-top:20px}.shot img{display:block;width:100%;height:auto;border:1px solid var(--rule)}.shot figcaption{font-size:22px;color:var(--ink3);margin-top:12px}body.reflow .shotcols{display:block}body.reflow ul.news li{font-size:15px;padding:10px 0}body.reflow ul.news li b{font-size:16px}.picA{grid-template-columns:420px 1fr;gap:70px}.picnums>div{border-top:2px solid var(--ink);padding:16px 0 22px;display:flex;flex-direction:column}.picnums .num{font:700 84px/1 var(--display)}.picnums>div:first-child .num{color:var(--red)}.picnums span:not(.num){font-size:24px;color:var(--ink2);margin-top:8px;line-height:1.45}.picgrid{display:grid;gap:18px;align-content:start}.picgrid.g5{grid-template-columns:repeat(5,1fr)}.picgrid.g4{grid-template-columns:repeat(4,1fr);gap:22px 26px}.picgrid img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--rule)}.picgrid figure{margin:0}.picgrid figcaption{font:italic 500 21px/1.35 var(--display);color:var(--ink);margin-top:8px}.capd img{width:236px;margin:0 auto}.capd figcaption{text-align:center;font-size:20px;max-width:360px;margin:8px auto 0}.picgrid.g4.capd{gap:14px 26px}body.reflow .picA{display:block}body.reflow .picnums .num{font-size:36px}body.reflow .picnums span:not(.num){font-size:14px}body.reflow .picgrid.g5{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}body.reflow .picgrid.g4{grid-template-columns:repeat(2,1fr);gap:12px}body.reflow .picgrid figcaption{font-size:13px}body.reflow .shot{margin-top:18px;padding-top:12px}body.reflow .shot figcaption{font-size:13px}body.reflow table.week td{font-size:15px;padding:10px 6px}
+
+body.reflow{overflow:auto;background:var(--paper)}
+body.reflow .stage{position:static;display:block;padding:0 0 70px}
+body.reflow .wrap{display:contents}
+body.reflow .slide,body.reflow .slide.cover{display:flex!important;flex-direction:column!important;position:relative;width:auto;height:auto;transform:none!important;
+  padding:52px 18px 30px;border-bottom:8px solid var(--soft);overflow:visible}
+body.reflow .slide.g-cobalt{border-bottom-color:#2A2A2A}
+body.reflow .slide::before{left:18px;right:18px;top:16px;font-size:12px;padding-bottom:8px}
+body.reflow .pg{right:18px;top:16px;font-size:12px}
+body.reflow h1,body.reflow .cover h1{font-size:40px}
+body.reflow h2{font-size:26px;line-height:1.3}
+body.reflow h3,body.reflow .step h3{font-size:19px}
+body.reflow .sub{font-size:16px;margin-top:10px}
+body.reflow .head{margin-bottom:22px}body.reflow .head::after{width:64px;height:4px;margin-top:14px}
+body.reflow .note{font-size:14px;margin-top:14px;padding-top:6px}
+body.reflow p[style],body.reflow .step p{font-size:15px!important}
+body.reflow .fill,body.reflow .cols{display:block;flex:none}
+body.reflow .c2>.obj+.obj,body.reflow .c21>.obj+.obj{border-left:none;padding-left:0;margin-left:0;border-top:1px solid var(--rule);margin-top:24px;padding-top:18px}
+body.reflow .obj{overflow-x:auto}
+body.reflow .obj.fill>table{height:auto}
+body.reflow th{font-size:12px;padding:8px 6px;width:auto!important}
+body.reflow td,body.reflow table.tight td{font-size:15px;padding:10px 6px}
+body.reflow td.n{font-size:28px}body.reflow td .small{font-size:12px}
+body.reflow .was,body.reflow .now{font-size:22px!important;text-decoration-thickness:2px}
+body.reflow .cover .c-l,body.reflow .cover .c-r{padding:0}
+body.reflow .cover .c-l{gap:22px}
+body.reflow .logo img{height:40px}
+body.reflow .cover .answer{font-size:16px;margin-top:16px}body.reflow .cover .answer b{font-size:24px}
+body.reflow .cover .meta{font-size:14px;padding-top:12px;margin-top:16px!important;border-top-width:4px}
+body.reflow .cover .c-r{margin-top:26px}
+body.reflow .cover .c-r>div{padding:14px 0 18px}
+body.reflow .cover .c-r .num{font-size:44px}
+body.reflow .cover .c-r span:not(.num){font-size:15px}
+body.reflow .pair{grid-template-columns:1fr}
+body.reflow .disc{padding:14px 0}body.reflow .disc+.disc{padding-left:0;border-left:none;margin-top:10px}
+body.reflow .disc .num{font-size:64px!important}body.reflow .disc b{font-size:19px}body.reflow .disc span{font-size:15px}
+body.reflow .steps{grid-template-columns:1fr;display:grid}
+body.reflow .step{padding:14px 0;gap:8px}body.reflow .step+.step{padding-left:0;border-left:none}
+body.reflow .step .num{font-size:40px}body.reflow .step .who{font-size:13px;margin-top:0}body.reflow .step .gate{font-size:14px;padding-top:8px}
+body.reflow .ask{font-size:18px;margin-top:20px;padding-top:12px;border-top-width:3px}
+body.reflow .hb,body.reflow .hb[style]{grid-template-columns:1fr 1fr 40px!important;gap:10px;padding:10px 0}
+body.reflow .hb label{font-size:14px}body.reflow .hb .tr{height:12px}body.reflow .hb b{font-size:22px}
+body.reflow .stack{height:40px;margin:12px 0 10px}body.reflow .stack>div{font-size:13px;padding:0 8px}
+body.reflow .legend{font-size:13px;gap:6px 14px}body.reflow .legend i{width:14px;height:14px}
+body.reflow .sum{grid-template-columns:1fr}body.reflow .sum dt{font-size:20px;padding:12px 0 0;border-bottom:none}body.reflow .sum dd{font-size:15px;padding:4px 0 12px}
+body.reflow b.num[style]{font-size:22px!important}body.reflow b.hot{font-size:20px}
+body.reflow span.why{font-size:12px}
+body.reflow .rchart{height:auto}
+body.reflow table.ex tr:first-child{display:none}
+body.reflow table.ex tr{display:grid;grid-template-columns:1fr 1fr;align-items:center;border-bottom:1px solid var(--rule);padding:8px 0}
+body.reflow table.ex td{border:none;padding:4px 6px;text-align:left}
+body.reflow table.ex td:nth-child(1),body.reflow table.ex td:nth-child(2){grid-column:1 / -1}
+body.reflow table.ex.models td:nth-child(2){grid-column:auto}body.reflow table.ex.models td:nth-child(4){grid-column:1 / -1}
+body.reflow table.ex td br{display:none}body.reflow table.ex td span.en,body.reflow table.ex td span.why{display:block}
+body.reflow .nav{height:56px}body.reflow #prev,body.reflow #next,body.reflow #pg,body.reflow #mode{display:none!important}
+</style>
+</head>
+<body>
+
+<main class="stage" id="stage">
+<section class="slide cover">
+  <div class="c-l">
+    <div class="logo"><img src="assets/engenius-logo.png" alt="Engenius English"></div>
+    <div>
+      <h1>อัปเดตงาน<br>สัปดาห์นี้</h1>
+      <p class="answer"><b>AI รุ่นใหม่ขึ้นใช้กับนักเรียนแล้ว</b> แอปเวอร์ชัน 1.5.4 ทดสอบบนมือถือแล้ว เปิดเนื้อหาได้ครบทุก Level และส่งขึ้น Store วันนี้</p>
+      <p class="meta">สรุปงาน AI ตรวจคำตอบ แอป เนื้อหา และระบบหลังบ้านของ Engenius English · วันที่ 23–27 พ.ย. 2569</p>
+    </div>
+  </div>
+  <div class="c-r">
+    <div><span class="num">85 / 75</span><span>คำตอบชุดเดียวกัน 90 ข้อ AI รุ่นใหม่ตรวจถูก 85 ข้อ รุ่นเดิม 75 ข้อ</span></div>
+    <div><span class="num">140</span><span>รูปประกอบใหม่ในแบบฝึกหัด AI ของ Level 3–6 วาดให้ตรงกับโจทย์</span></div>
+    <div><span class="num">6 รอบ</span><span>ทดสอบใน 2 วัน รวม 275 คำตอบ และทดสอบบนมือถือจริงอีก 2 ครั้ง</span></div>
+  </div>
+</section>
+
+<section class="slide g-white">
+  <div class="head">
+    <h2>สัปดาห์นี้ทำอะไรไปบ้าง</h2>
+  </div>
+  <div class="obj fill">
+    <table class="tight week">
+      <tr><th style="width:250px">วัน</th><th>งานหลัก</th></tr>
+      <tr><td><b>จ. 23 พ.ย.</b></td><td>บอร์ดอันดับ (Leaderboard) เปิดได้ใน 3–4 วินาที จากเดิมที่ต้องรอ 37–60 วินาที</td></tr>
+      <tr><td><b>อ. 24 พ.ย.</b></td><td>ตรวจเนื้อหาแบบฝึกหัด AI ของ Level 3–6 ครบ 1,085 ข้อ และแก้ร่วมกับทีม · แก้เวลาเรียนในรายงานครูที่หายเมื่อนักเรียนทำบทซ้ำ · ทดสอบกฎตรวจตามกติกาฉบับที่ 1</td></tr>
+      <tr><td><b>พ. 25 พ.ย.</b></td><td>ทดสอบรอบ 26–29 · เปลี่ยนรูปประกอบที่ไม่ตรงโจทย์ · เขียนคำสั่งโจทย์ให้ชัดขึ้น · คำถามยาวไม่ล้นจอ · กดไมค์ซ้ำเพื่อหยุดอัดได้</td></tr>
+      <tr class="mark"><td><b>พฤ. 26 พ.ย.</b></td><td>ทดสอบบนมือถือจริงครั้งแรก · AI รุ่นใหม่ขึ้นใช้กับนักเรียน · แก้คำแปลไทยและกฎเนื้อหาผิดไม่ผ่าน · รองรับ Exercise 6 ของ Level 5–6 · ทดสอบรอบ 30–31 · build แอป 1.5.4</td></tr>
+      <tr><td><b>ศ. 27 พ.ย.</b></td><td>เริ่มใช้กฎ “ต้องตอบให้ครบทุกส่วน” · ทดสอบแอป 1.5.4 บนมือถือ แล้วส่งขึ้น Store</td></tr>
+    </table>
+  </div>
+  <span class="pg">2</span>
+</section>
+
+<section class="slide g-white">
+  <div class="head">
+    <h2>AI รุ่นใหม่ขึ้นใช้กับนักเรียนแล้วตั้งแต่ 26 พ.ย.</h2>
+    <p class="sub">ก่อนขึ้นระบบ ทีมให้ AI รุ่นเดิมกับรุ่นใหม่ตรวจคำตอบชุดเดียวกัน 90 ข้อ ผู้ทดสอบตัดสินเองก่อนเห็นคะแนน</p>
+  </div>
+  <div class="pair" style="flex:none;height:330px">
+    <div class="disc"><b>รุ่นเดิม</b><span>ตรวจถูก จาก 90 ข้อ</span><span class="num" style="color:var(--ink3)">75</span></div>
+    <div class="disc f-mint"><b>รุ่นใหม่</b><span>ตรวจถูก จาก 90 ข้อ</span><span class="num">85</span></div>
+  </div>
+  <div class="obj" style="margin-top:34px">
+    <table class="tight">
+      <tr><th>สิ่งที่นักเรียนพูด</th><th>รุ่นเดิมได้ยินเป็น</th><th class="r" style="width:180px">รุ่นเดิม</th><th class="r" style="width:180px">รุ่นใหม่</th></tr>
+      <tr><td><span class="en">Thanks a million.</span></td><td><span class="en">Thanks, I'm in there.</span></td><td class="r"><span class="was">51</span></td><td class="r"><span class="now">97</span></td></tr>
+      <tr><td><span class="en">He is making merit.</span></td><td><span class="en">He is making money.</span></td><td class="r"><span class="was">45</span></td><td class="r"><span class="now">97</span></td></tr>
+      <tr><td><span class="en">The gazebo is next to the fountain.</span></td><td><span class="en">The geyser ball is actually found.</span></td><td class="r"><span class="was">37</span></td><td class="r"><span class="now">97</span></td></tr>
+    </table>
+  </div>
+  <p class="note">ข้อที่รุ่นใหม่ตรวจถูกแต่รุ่นเดิมตรวจผิดมี 10 ข้อ เกือบทั้งหมดเป็นเรื่องการฟังเสียง ส่วนข้อที่รุ่นเดิมถูกแต่รุ่นใหม่ผิดไม่มีเลย</p>
+  <span class="pg">3</span>
+</section>
+
+<section class="slide g-cobalt">
+  <div class="head">
+    <h2>กฎตรวจและคำแปลที่ปรับเพิ่ม 26–27 พ.ย.</h2>
+    <p class="sub">ทุกข้อมาจากที่ทีมทดสอบเจอบนมือถือจริงวันที่ 26 พ.ย.</p>
+  </div>
+  <div class="obj fill">
+    <table class="ex">
+      <tr><th style="width:380px">ปัญหาที่เจอ</th><th>โจทย์ และคำตอบของนักเรียน</th><th class="r" style="width:270px">ก่อนแก้</th><th class="r" style="width:270px">หลังแก้</th></tr>
+      <tr><td><b>ตอบผิด แต่ AI ให้ผ่าน</b></td><td>คำใบ้ให้ทายว่าเป็นคอ นักเรียนตอบ <span class="en">It is the nose.</span><br><span class="why">ตอนนี้ถ้าเนื้อหาผิด จะไม่ผ่านแม้ไวยากรณ์ดี</span></td><td class="r"><span class="was">62</span></td><td class="r"><span class="now">31</span></td></tr>
+      <tr><td><b>ตอบไม่ครบ แต่ AI ให้ผ่าน</b></td><td>โจทย์ให้นัดเพื่อนโดยบอกทั้งสถานที่และเวลา นักเรียนบอกแค่เวลา<br><span class="why">AI บอกว่า “ตอบให้ครบทุกส่วนของคำถามนะ” · เริ่มใช้กับ 2 ข้อก่อน</span></td><td class="r"><span class="was">78</span></td><td class="r"><span class="now">59</span></td></tr>
+      <tr><td><b>คำแปลไทยผิด</b></td><td><span class="en">I went fishing with my grandad.</span><br><span class="why">ตัวอย่างคำตอบที่ AI แปลให้นักเรียนดู</span></td><td class="r"><span class="was" style="font-size:32px">ไปตกปลาด้วยปู่</span></td><td class="r"><span class="now" style="font-size:32px">ไปตกปลากับปู่</span></td></tr>
+      <tr><td><b>ตัวอักษรเป็นกล่อง</b></td><td>บางครั้ง AI ใส่ตัวอักษรที่ฟอนต์ในแอปไม่มี เช่น อักษรจีน<br><span class="why">ตอนนี้ระบบตัดคำแปลนั้นออกก่อนส่ง แอปจะแสดงภาษาอังกฤษแทน</span></td><td class="r"><span class="was" style="font-size:32px">กล่องสี่เหลี่ยม</span></td><td class="r"><span class="now" style="font-size:32px">ภาษาอังกฤษ</span></td></tr>
+    </table>
+  </div>
+  <span class="pg">4</span>
+</section>
+
+<section class="slide g-white">
+  <div class="head">
+    <h2>กติกาตรวจคำตอบก้ำกึ่ง ฉบับที่ 1</h2>
+    <p class="sub">ผู้ทดสอบ 3 คนกับหัวหน้าทีมตัดสินร่วมกันเมื่อ 20 พ.ย. ให้ AI ตัดสินคำตอบแบบนี้เหมือนกันทุกครั้ง</p>
+  </div>
+  <div class="obj fill">
+    <table class="tight rules" style="height:auto">
+      <tr><th style="width:560px">กรณี</th><th>ตัวอย่างคำตอบ</th><th style="width:300px">ตัดสิน</th></tr>
+      <tr><td>คำขอที่ไม่บอกว่าขออะไร</td><td><span class="en">Could you get me?</span> (โจทย์ให้ขอกาแฟ)</td><td><span class="stk hi">ไม่ผ่าน</span></td></tr>
+      <tr><td>คำขอที่ใช้คำชี้แทนของที่โจทย์พูดถึง</td><td><span class="en">Can you mail this?</span> (โจทย์ให้ขอให้ส่งจดหมาย)</td><td><span class="stk mid">ผ่าน แต่หักคะแนน</span></td></tr>
+      <tr><td>บอกอารมณ์ถูก แต่ใช้ He/She ผิดจากคนในรูป</td><td><span class="en">She is worried.</span> กับรูปผู้ชาย</td><td><span class="stk hi">ไม่ผ่าน</span></td></tr>
+      <tr><td>แปลใจความหลักได้ แต่ขาดคำขยายหนึ่งคำ</td><td><span class="en">salmon</span> ที่ไม่มีคำว่า <span class="en">grilled</span></td><td><span class="stk mid">ผ่าน แต่หักคะแนน</span></td></tr>
+      <tr><td>แปลแล้วความหมายไปตกที่ผิดคน</td><td><span class="en">Look after me.</span> สำหรับ “ดูแลตัวเองด้วยนะ”</td><td><span class="stk hi">ไม่ผ่าน</span></td></tr>
+      <tr><td>ใจความครบ แต่ประโยคไม่สมบูรณ์</td><td><span class="en">The dozen eggs.</span> · <span class="en">Is ear.</span></td><td><span class="stk mid">ผ่าน แต่หักคะแนน</span></td></tr>
+      <tr><td>บอกแค่คำบอกปริมาณ ไม่บอกว่าเป็นอะไร</td><td><span class="en">This is a loaf.</span> (ขาดคำว่า <span class="en">bread</span>)</td><td><span class="stk hi">ไม่ผ่าน</span></td></tr>
+      <tr><td>ตอบบทสนทนาไม่รับเรื่องที่อีกฝ่ายพูด</td><td>เพื่อนชวนฝึกภาษาอังกฤษ ตอบแค่ <span class="en">I'm happy.</span></td><td><span class="stk hi">ไม่ผ่าน</span></td></tr>
+    </table>
+  </div>
+  <p class="note">“ผ่าน แต่หักคะแนน” คือคะแนนรวมไม่เกิน 85 · ทดสอบกฎเมื่อ 24 พ.ย. ตรงกติกาเพิ่มจาก 21 เป็น 30 จาก 40 ข้อ ไม่มีข้อที่ควรผ่านถูกตัดตก · ยังไม่ขึ้นใช้กับนักเรียน</p>
+  <span class="pg">5</span>
+</section>
+
+<section class="slide g-white">
+  <div class="head">
+    <h2>แอปเวอร์ชัน 1.5.4 มีอะไรใหม่</h2>
+  </div>
+  <div class="cols shotcols">
+    <div class="obj">
+      <ul class="news">
+        <li><b>ระหว่างรอผลจาก AI</b> มีข้อความบอกว่ากำลังทำอะไร ตามภาษาของเมนู หยุดที่ “ใกล้เสร็จแล้ว” ไม่วนซ้ำ และมีข้อความสีเขียวบอกว่าผลจาก AI อาจคลาดเคลื่อนได้</li>
+        <li><b>ไมค์</b> ถ้าเคยกดไม่อนุญาต กดไมค์อีกครั้งจะขอสิทธิ์ใหม่ หรือพาไปหน้าตั้งค่าของแอป ใช้ได้ทั้ง Android และ iPhone · กดไมค์ซ้ำเพื่อหยุดอัดได้ อัดได้นานสุด 15 วินาที</li>
+        <li><b>ระบบตรวจขัดข้อง</b> แอปบอกให้ลองพูดใหม่ แทนการให้ 0 คะแนน</li>
+        <li><b>หน้าจอ</b> ซ่อนแถบด้านบนจอบน Android 15 · คำถามยาวไม่ทับปุ่มดูตัวอย่าง · ดูรูปโจทย์แบบขยายได้</li>
+      </ul>
+    </div>
+    <figure class="shot">
+      <img src="assets/app-154-waiting.png" alt="หน้าแบบฝึกหัด AI แบบพิมพ์ ระหว่างรอผลตรวจ มีข้อความ ใกล้เสร็จแล้ว และข้อความสีเขียว ผลตรวจจาก AI อาจคลาดเคลื่อนได้ ใช้เป็นแนวทางในการฝึกนะ">
+      <figcaption>ระหว่างรอผลตรวจ Level 5 บท 22 แบบฝึกหัด 6</figcaption>
+    </figure>
+  </div>
+  <span class="pg">6</span>
+</section>
+
+<section class="slide g-white">
+  <div class="head">
+    <h2>รูปประกอบที่วาดใหม่ 140 รูป</h2>
+    <p class="sub">วาดด้วย AI ภาพ (Codex) ให้ตรงกับโจทย์และคำตอบของแต่ละข้อ ใช้ตัวละครชุดเดิมของบทเรียน แล้วทีมตรวจทุกรูปก่อนใส่ในแอป</p>
+  </div>
+  <div class="cols picA">
+    <div class="obj picnums">
+      <div><span class="num">140</span><span>รูปใหม่ ใส่ในแอปแล้วทั้งหมด</span></div>
+      <div><span class="num">30</span><span>แบบฝึกหัดใน Level 3–6 ที่ได้รูปใหม่</span></div>
+      <div><span class="num">1,085</span><span>ข้อในแบบฝึกหัด AI ของ Level 3–6 ที่ตรวจครบทุกข้อ</span></div>
+    </div>
+    <div class="obj picgrid g5"><img src="assets/codex/a002.jpg" alt="It is a kettlebell."><img src="assets/codex/a003.jpg" alt="I&#x27;d tell my friend about the monkeys. They were very funny."><img src="assets/codex/a013.jpg" alt="Tom is the oldest of the three."><img src="assets/codex/a023.jpg" alt="It is raining now."><img src="assets/codex/a035.jpg" alt="I go boating with my family on the weekend. I want to try rafting."><img src="assets/codex/a089.jpg" alt="He takes the subway to work."><img src="assets/codex/a090.jpg" alt="I would like to buy a bag of chips."><img src="assets/codex/a092.jpg" alt="I need a roll of tissue."><img src="assets/codex/a101.jpg" alt="She is middle-aged and has long straight hair."><img src="assets/codex/a103.jpg" alt="He has curly brown hair."></div>
+  </div>
+  <span class="pg">7</span>
+</section>
+
+<section class="slide g-white">
+  <div class="head">
+    <h2>ทุกรูปวาดให้ตรงกับคำตอบของโจทย์</h2>
+    <p class="sub">ตัวอย่างจาก Level 5 บท 18 แบบฝึกหัด 6 โจทย์ถามว่าคนในรูปกำลังทำอะไร ใต้รูปคือคำตอบที่ถูก</p>
+  </div>
+  <div class="obj picgrid g4 capd"><figure><img src="assets/codex/b09.jpg" alt=""><figcaption>He is buying a ruler at a stationery store.</figcaption></figure><figure><img src="assets/codex/b10.jpg" alt=""><figcaption>She is buying some roses at a flower shop.</figcaption></figure><figure><img src="assets/codex/b12.jpg" alt=""><figcaption>She is buying some dog food at a pet shop.</figcaption></figure><figure><img src="assets/codex/b14.jpg" alt=""><figcaption>She is buying a diamond ring at a jewelry store.</figcaption></figure><figure><img src="assets/codex/b15.jpg" alt=""><figcaption>He is buying some vitamins at a pharmacy.</figcaption></figure><figure><img src="assets/codex/b19.jpg" alt=""><figcaption>She is buying a guitar at a music store.</figcaption></figure><figure><img src="assets/codex/b20.jpg" alt=""><figcaption>He is drinking a cup of coffee at a coffee shop.</figcaption></figure><figure><img src="assets/codex/b27.jpg" alt=""><figcaption>She is eating some cake at a bakery.</figcaption></figure></div>
+  <span class="pg">8</span>
+</section>
+
+<section class="slide g-white">
+  <div class="head">
+    <h2>ระบบหลังบ้าน</h2>
+  </div>
+  <div class="obj fill">
+    <dl class="sum sys">
+      <dt>บอร์ดอันดับ</dt><dd>เดิมเปิดหน้าอันดับต้องรอ 37–60 วินาที บางครั้งไม่ขึ้นเลย ตอนนี้ระบบคำนวณอันดับเตรียมไว้ทุก 5 นาที เปิดได้ใน 3–4 วินาที (23 พ.ย.)</dd>
+      <dt>เวลาเรียน</dt><dd>เดิมเมื่อนักเรียนทำบทซ้ำ เวลาของรอบใหม่เขียนทับรอบเก่า เวลาเรียนรวมในรายงานครูจึงลดลง ตอนนี้บวกเพิ่มทุกรอบ (24 พ.ย.) เวลาที่หายไปก่อนหน้านี้กู้คืนไม่ได้</dd>
+      <dt>Exercise 6</dt><dd>รองรับ Exercise 6 ของ Level 5–6 อีก 33 บท เดิมทำจบแล้วแอปขึ้นกล่อง error โรงเรียนที่ไม่มีแพ็กเกจ AI ยังเห็นความคืบหน้าเท่าเดิม (26 พ.ย.)</dd>
+      <dt>ไม่ขึ้น error</dt><dd>เมื่อ AI ตอบกลับไม่ครบ ระบบตรวจใหม่ให้เองอัตโนมัติ คืนวันที่ 26–27 พ.ย. แอปส่งมาตรวจ 758 ครั้ง ไม่มี error เลย</dd>
+    </dl>
+  </div>
+  <span class="pg">9</span>
+</section>
+
+<section class="slide g-white">
+  <div class="head">
+    <h2>ผลทดสอบสัปดาห์นี้</h2>
+    <p class="sub">ทีมทดสอบตอบเองแล้วตัดสินก่อนเห็นผล นับว่า AI ตรวจถูกเมื่อผลตรงกับที่คนตัดสิน</p>
+  </div>
+  <div class="obj fill">
+    <table class="tight trend">
+      <tr><th style="width:330px">การทดสอบ</th><th>ทดสอบอะไร</th><th class="r" style="width:400px">ผล</th></tr>
+      <tr><td><b>รอบ 26–27</b><span class="small">25 พ.ย.</span></td><td>แบบฝึกหัด AI ชุดใหม่ของ Level 3–6 และรูปประกอบใหม่</td><td class="r"><b class="num">95%</b><span class="small">144 จาก 151 ข้อ</span></td></tr>
+      <tr><td><b>รอบ 28–29</b><span class="small">25 พ.ย.</span></td><td>ข้อทายอวัยวะจากคำใบ้ภาษาไทย คำตอบเป็นคำสั้น ๆ คำเดียว</td><td class="r"><b class="num">82%</b><span class="small">62 จาก 76 ข้อ</span></td></tr>
+      <tr><td><b>มือถือจริง</b><span class="small">26 พ.ย.</span></td><td>3 คน บน Android, iPhone และเว็บ คนละราว 120 ข้อ เจอเรื่องคำแปลไทย ชื่อคน ตัวอักษรเป็นกล่อง และไมค์</td><td class="r"><span class="stk ok">แก้แล้วเกือบทั้งหมด</span></td></tr>
+      <tr class="mark"><td><b>รอบ 30–31</b><span class="small">26 พ.ย.</span></td><td>ยืนยันสิ่งที่แก้หลังทดสอบบนมือถือ ใช้เกณฑ์ผ่าน 60 เท่ากับในแอป</td><td class="r"><b class="num">96%</b><span class="small">46 จาก 48 ข้อ</span></td></tr>
+      <tr><td><b>แอป 1.5.4</b><span class="small">27 พ.ย.</span></td><td>Android 2 เครื่อง และ iPhone เช็ก 16 ข้อ ตั้งแต่ติดตั้ง เปิดบทเรียนทุก Level ไมค์ ไปจนถึงบท AI</td><td class="r"><b class="num">13/16</b><span class="small">ผ่านทั้ง 3 เครื่อง</span></td></tr>
+    </table>
+  </div>
+  <p class="note">รอบ 28–29 ต่ำเพราะ AI ยังฟังคำสั้นผิด เช่น ankle เป็น anchor และคำสั่งโจทย์ยังไม่ชัด ซึ่งแก้คำสั่งแล้ว · แอป 1.5.4 ข้อที่ไม่ผ่าน 3 ข้อเป็นเรื่องเดียวกันทั้ง 3 เครื่อง คือข้อความสีเขียวเมื่อเมนูเป็นภาษาไทย</p>
+  <span class="pg">10</span>
+</section>
+
+<section class="slide g-white">
+  <div class="head">
+    <h2>แอป 1.5.4 ส่งขึ้น Store วันนี้ และ 1 เรื่องที่จะตามแก้</h2>
+    <p class="sub">เจอจากการทดสอบแอป 1.5.4 วันที่ 27 พ.ย. เรื่องอื่นผ่านหมด รวมถึงเปิดบทเรียนได้ทุก Level</p>
+  </div>
+  <div class="obj fill">
+    <table class="tight" style="height:auto">
+      <tr><th style="width:470px">เรื่อง</th><th>รายละเอียด</th><th style="width:240px">สถานะ</th></tr>
+      <tr><td><b>ข้อความสีเขียวไม่ขึ้นเมื่อเมนูเป็นภาษาไทย</b></td><td>เมนูอังกฤษขึ้นปกติ สาเหตุคือช่องข้อความเตี้ยกว่าความสูงของตัวอักษรไทย แก้แล้วและลองใน Unity ข้อความขึ้นครบ</td><td><span class="stk ok">แก้โค้ดแล้ว</span></td></tr>
+    </table>
+  </div>
+  <span class="pg">11</span>
+</section>
+
+</main>
+<nav class="nav" aria-label="เลื่อนสไลด์">
+  <button type="button" id="prev" aria-label="สไลด์ก่อนหน้า">← ก่อนหน้า</button>
+  <span class="pgn" id="pg"></span>
+  <button type="button" id="next" aria-label="สไลด์ถัดไป">ถัดไป →</button>
+  <button type="button" id="mode">อ่านแบบเลื่อน</button>
+  
+</nav>
+<script>
+// Slides advance only from the buttons and keyboard, so dragging over text selects it for copying.
+const slides=[...document.querySelectorAll('.slide')];
+let i=0,scroll=false;
+const narrow=()=>matchMedia('(max-width:820px)').matches;
+function fit(){
+  const rf=narrow();document.body.classList.toggle('reflow',rf);
+  if(rf){slides.forEach(sl=>sl.style.transform='');return}
+  if(scroll){
+    const w=Math.min(innerWidth-16,1100),s=w/1920;
+    slides.forEach(sl=>{sl.style.transform=`scale(${s})`;
+      if(!sl.parentElement.classList.contains('wrap')){const d=document.createElement('div');d.className='wrap';sl.before(d);d.appendChild(sl)}
+      sl.parentElement.style.width=w+'px';sl.parentElement.style.height=(1080*s)+'px'});
+  }else{
+    const s=Math.min(innerWidth/1920,(innerHeight-56)/1080)*.985;
+    slides.forEach(sl=>sl.style.transform=`scale(${s})`);
+  }
+}
+function show(n){i=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,k)=>s.classList.toggle('on',k===i));
+  document.getElementById('pg').textContent=(i+1)+' / '+slides.length;try{history.replaceState(null,'','#'+(i+1))}catch(e){}}
+function setMode(sc){scroll=sc;document.body.classList.toggle('scroll',sc);
+  document.getElementById('mode').textContent=sc?'โหมดนำเสนอ':'อ่านแบบเลื่อน';
+  ['prev','next','pg'].forEach(id=>document.getElementById(id).style.display=sc?'none':'');
+  if(!sc){document.querySelectorAll('.wrap').forEach(w=>w.replaceWith(w.firstChild));show(i)}
+  fit()}
+document.getElementById('prev').onclick=()=>show(i-1);
+document.getElementById('next').onclick=()=>show(i+1);
+document.getElementById('mode').onclick=()=>setMode(!scroll);
+document.addEventListener('keydown',e=>{if(scroll||e.ctrlKey||e.metaKey)return;
+  if(['ArrowRight','PageDown'].includes(e.key)){e.preventDefault();show(i+1)}
+  if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(i-1)}
+  if(e.key==='Home')show(0);if(e.key==='End')show(slides.length-1)});
+addEventListener('resize',fit);
+const h=parseInt(location.hash.slice(1));show(Number.isFinite(h)?h-1:0);
+setMode(narrow());
+</script>
+</body>
+</html>
