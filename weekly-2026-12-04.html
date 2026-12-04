@@ -257,15 +257,15 @@ body.reflow .nav{height:56px}body.reflow #prev,body.reflow #next,body.reflow #pg
   <div class="cols shotcols">
     <div class="obj">
       <ul class="news">
-        <li><b>ไม่ได้ยินเสียง ไม่ให้คะแนน</b> ถ้าคลิปไม่มีเสียงพูด ระบบตรวจจะไม่ให้คะแนน และบอกให้นักเรียนพูดดังขึ้นใกล้ไมค์ ขึ้นใช้กับนักเรียนแล้วตั้งแต่ 1 ธ.ค.</li>
+        <li><b>ไม่ได้ยินเสียง ไม่ให้คะแนน</b> ถ้าคลิปไม่มีเสียงพูด ระบบตรวจจะไม่ให้คะแนน และขึ้นข้อความให้ลองพูดใหม่หรือตรวจไมค์ ขึ้นใช้กับนักเรียนแล้วตั้งแต่ 1 ธ.ค.</li>
         <li><b>ระบบตรวจขัดข้อง ไม่ให้ 0 คะแนน</b> แอปบอกให้ลองพูดใหม่ และไม่บันทึกเป็นคำตอบผิด</li>
         <li><b>ส่งผลไม่หลุด</b> ถ้าส่งผลการออกเสียงไม่สำเร็จ แอปลองส่งซ้ำและเก็บไว้ส่งรอบหน้า ไม่ขึ้นกล่อง “ไม่มีอินเทอร์เน็ต” ทั้งที่เน็ตยังใช้ได้</li>
         <li><b>ฟังเสียงตัวเองซ้ำได้</b> บทคำศัพท์เก็บเสียงของแต่ละคำแยกกัน กดเล่นซ้ำได้ทุกคำ</li>
       </ul>
     </div>
     <figure class="shot">
-      <img src="assets/app-1204/mic-after-stop.jpg" alt="หน้าแบบฝึกหัด AI หลังแตะหยุดอัด ปุ่มไมค์กลับเป็นรูปไมค์ และปุ่มเล่นเสียงเป็นสีเหลืองพร้อมใช้">
-      <figcaption>หลังแตะหยุด ปุ่มเล่นซ้ำพร้อมใช้ทันที</figcaption>
+      <img src="assets/app-1204/mic-no-speech.jpg" alt="แบบฝึกหัด AI แบบพูด หลังกดตรวจคลิปที่ไม่มีเสียงพูด ขึ้นข้อความสีแดง Couldn't detect any words. Please try again or check your microphone. คะแนนยังเป็น 0">
+      <figcaption>คลิปไม่มีเสียงพูด ระบบไม่ให้คะแนน และให้ลองพูดใหม่ · Level 3 บท 10 แบบฝึกหัด 4</figcaption>
     </figure>
   </div>
   <p class="note">เสียงรบกวนในห้องบางแบบยังผ่านตัวกรองเสียงเงียบได้ ทีมกำลังปรับต่อ</p>
@@ -308,13 +308,26 @@ body.reflow .nav{height:56px}body.reflow #prev,body.reflow #next,body.reflow #pg
 <section class="slide g-white">
   <div class="head">
     <h2>หน้าผลแบบฝึกหัด AI แบบใหม่</h2>
-    <p class="sub">หน้าผลมีปุ่ม “ดูทักษะ” ข้างปุ่ม “ดูคำตอบ” แสดงคะแนน AI เฉลี่ยในวงกลมที่เปลี่ยนสีตามระดับ และคะแนนแยกทักษะ คิดจากการตอบครั้งแรกของแต่ละข้อ แบบพิมพ์มีความตรงประเด็นและไวยากรณ์ แบบพูดมีความคล่องเพิ่ม</p>
+    <p class="sub">หน้าผลมีปุ่ม “ดูทักษะ” ข้างปุ่ม “ดูคำตอบ” · หน้าดูคำตอบแสดงประโยคที่นักเรียนพูด พร้อมคะแนนแยกความคล่อง ไวยากรณ์ และความตรงประเด็นของแต่ละข้อ</p>
   </div>
   <div class="cols twoshot">
-    <figure class="shot"><img src="assets/app-1204/ai-result-page.jpg" alt="หน้าผลแบบฝึกหัด AI แสดงเวลารวม คะแนนรวม ประสิทธิภาพ และปุ่ม ดูคำตอบ กับ ดูทักษะ"><figcaption>หน้าผลหลังทำครบ มีปุ่ม “ดูทักษะ” เพิ่มขึ้นมา</figcaption></figure>
-    <figure class="shot"><img src="assets/app-1204/ai-view-skills.jpg" alt="หน้าต่าง ทักษะของคุณ วงกลมคะแนน AI 87% แถบความตรงประเด็น 83% และไวยากรณ์ 99%"><figcaption>หน้าต่าง “ทักษะของคุณ” · Level 4 บท 17 แบบฝึกหัด 6</figcaption></figure>
+    <figure class="shot"><img src="assets/app-1204/ai-result-spoken.jpg" alt="หน้าผลแบบฝึกหัด AI แบบพูด เวลารวม 02.13 นาที คะแนนรวม 2,500 ประสิทธิภาพ 100% และปุ่ม ดูคำตอบ กับ ดูทักษะ"><figcaption>หน้าผลหลังทำครบ มีปุ่ม “ดูทักษะ” เพิ่มขึ้นมา · Level 3 บท 10 แบบฝึกหัด 4</figcaption></figure>
+    <figure class="shot"><img src="assets/app-1204/ai-view-answers-spoken.jpg" alt="หน้าต่างคำตอบ แสดงประโยคที่พูด เช่น I really like to play sports. พร้อมคะแนน 96/100 Fluency 8/10 Grammar 20/20 Content 67/70"><figcaption>หน้าต่าง “คำตอบ” · ประโยคที่พูดและคะแนนของแต่ละข้อ</figcaption></figure>
   </div>
   <span class="pg">7</span>
+</section>
+
+<section class="slide g-white">
+  <div class="head">
+    <h2>“ดูทักษะ” มี 3 แบบตามชนิดแบบฝึกหัด</h2>
+    <p class="sub">วงกลมแสดงคะแนน AI เฉลี่ย สีเปลี่ยนตามระดับ (แดง ส้ม เหลือง เขียว) และมีแถบคะแนนแยกทักษะ คิดจากการตอบครั้งแรกของแต่ละข้อ</p>
+  </div>
+  <div class="cols" style="grid-template-columns:1fr 1fr 1fr;gap:40px;align-items:start">
+    <figure class="shot"><img src="assets/app-1204/skills-typed.jpg" alt="ทักษะของคุณ แบบพิมพ์ คะแนน AI 87% ความตรงประเด็น 83% ไวยากรณ์ 99%"><figcaption><b>แบบพิมพ์</b> · ความตรงประเด็น และไวยากรณ์</figcaption></figure>
+    <figure class="shot"><img src="assets/app-1204/skills-spoken.jpg" alt="ทักษะของคุณ แบบพูดแต่งประโยค คะแนน AI 96% ความตรงประเด็น 97% ไวยากรณ์ 98% ความคล่องแคล่ว 87%"><figcaption><b>แบบพูดแต่งประโยค</b> · เพิ่มความคล่องแคล่ว</figcaption></figure>
+    <figure class="shot"><img src="assets/app-1204/skills-readaloud.jpg" alt="Your Skills แบบพูดตาม AI Score 64% และ Fluency 64%"><figcaption><b>แบบพูดตาม</b> · ความคล่องแคล่วอย่างเดียว (ภาพจากเมนูภาษาอังกฤษ)</figcaption></figure>
+  </div>
+  <span class="pg">8</span>
 </section>
 
 <section class="slide g-white">
@@ -326,7 +339,7 @@ body.reflow .nav{height:56px}body.reflow #prev,body.reflow #next,body.reflow #pg
     <figure class="shot"><img src="assets/app-1204/typed-keyboard.jpg" alt="แบบฝึกหัด AI แบบพิมพ์ แป้นพิมพ์บนจอมีแถวตัวเลข 1 ถึง 0 และเครื่องหมาย : กับ -"><figcaption>แป้นพิมพ์มีแถวตัวเลข</figcaption></figure>
     <figure class="shot"><img src="assets/app-1204/typed-waiting.jpg" alt="ระหว่างรอผล ข้อความ ใกล้เสร็จแล้ว และข้อความสีเขียว ผลตรวจจาก AI อาจคลาดเคลื่อนได้ ใช้เป็นแนวทางในการฝึกนะ"><figcaption>ระหว่างรอผลตรวจจาก AI</figcaption></figure>
   </div>
-  <span class="pg">8</span>
+  <span class="pg">9</span>
 </section>
 
 <section class="slide g-white">
@@ -347,23 +360,19 @@ body.reflow .nav{height:56px}body.reflow #prev,body.reflow #next,body.reflow #pg
       <figcaption>Level 1 บท 1 · แถบสีฟ้าอยู่ที่ท่อนที่กำลังร้อง</figcaption>
     </figure>
   </div>
-  <span class="pg">9</span>
+  <span class="pg">10</span>
 </section>
 
 <section class="slide g-white">
   <div class="head">
     <h2>Leaderboard และจำนวนบทเรียน</h2>
+    <p class="sub">ขึ้นใช้แล้วตั้งแต่ 1 ธ.ค. · Leaderboard โรงเรียน (ข้อกำหนด ข้อ 15) แสดงเฉพาะโรงเรียนของตัวเอง พร้อมแถบอันดับของตัวเองด้านล่าง · Leaderboard ทั่วไป (ข้อ 16) แสดงอันดับเทียบกับนักเรียนทั้งกรุงเทพมหานคร รอทดสอบด้วยบัญชีนักเรียน กทม. · บทเรียนทั้งหมดนับเฉพาะบทเรียนปกติตามแพ็กเกจ จาก 192 บท</p>
   </div>
-  <div class="obj fill">
-    <table class="tight week">
-      <tr><th style="width:420px">รายการ</th><th>สิ่งที่นักเรียนเห็น</th><th style="width:330px">สถานะ</th></tr>
-      <tr><td><b>Leaderboard โรงเรียน</b><br>ข้อกำหนด ข้อ 15</td><td>เฉพาะโรงเรียนของตัวเอง พร้อมอันดับของตัวเองในโรงเรียน</td><td>ขึ้นใช้แล้ว 1 ธ.ค.</td></tr>
-      <tr><td><b>Leaderboard ทั่วไป</b><br>ข้อกำหนด ข้อ 16</td><td>อันดับของตัวเองเมื่อเทียบกับนักเรียนทั้งกรุงเทพมหานคร</td><td>ขึ้นใช้แล้ว 1 ธ.ค. รอทดสอบด้วยบัญชีนักเรียน กทม.</td></tr>
-      <tr><td><b>Total Lessons</b></td><td>นับเฉพาะบทเรียนปกติตามแพ็กเกจ แสดงเป็นจำนวนที่เรียนแล้วจาก 192 บท</td><td>ขึ้นใช้แล้ว 1 ธ.ค.</td></tr>
-      <tr><td><b>หน้าผลแบบฝึกหัด AI</b><br>ปุ่ม “ดูทักษะ”</td><td>คะแนน AI เฉลี่ย และคะแนนแยกทักษะ (ดูภาพหน้า 7)</td><td>อยู่ในแอปเวอร์ชันถัดไป</td></tr>
-    </table>
+  <div class="cols twoshot">
+    <figure class="shot"><img src="assets/app-1204/leaderboard-school.jpg" alt="Leaderboard แบบโรงเรียน School 1 (Demo) อันดับ 1 ถึง 3 และแถบอันดับของคุณ 4 จาก 38 คน"><figcaption>Leaderboard โรงเรียน · แถบล่างบอก “อันดับของคุณ 4 จาก 38 คน” (บัญชีทดสอบ)</figcaption></figure>
+    <figure class="shot"><img src="assets/app-1204/profile-total-lessons.jpg" alt="หน้าโปรไฟล์ คะแนนรวม คะแนนเฉลี่ย บทเรียนทั้งหมด 107 จาก 192 และปุ่มกระดานคะแนนแบบทั่วโลกกับแบบโรงเรียน"><figcaption>หน้าโปรไฟล์ · บทเรียนทั้งหมด 107/192 และปุ่มเข้า Leaderboard ทั้งสองแบบ</figcaption></figure>
   </div>
-  <span class="pg">10</span>
+  <span class="pg">11</span>
 </section>
 
 <section class="slide g-white">
@@ -381,7 +390,7 @@ body.reflow .nav{height:56px}body.reflow #prev,body.reflow #next,body.reflow #pg
       <li><b>เว็บบนมือถือ</b> คีย์บอร์ดไม่บีบหน้าจอเกมเมื่อเปิดเต็มจอ</li>
     </ul>
   </div>
-  <span class="pg">11</span>
+  <span class="pg">12</span>
 </section>
 
 <section class="slide g-cobalt">
@@ -397,7 +406,7 @@ body.reflow .nav{height:56px}body.reflow #prev,body.reflow #next,body.reflow #pg
       <tr><td><b>4</b></td><td>ส่งแอปเวอร์ชันถัดไปขึ้น App Store และ Google Play [วันที่ __]</td></tr>
     </table>
   </div>
-  <span class="pg">12</span>
+  <span class="pg">13</span>
 </section>
 
 </main>
